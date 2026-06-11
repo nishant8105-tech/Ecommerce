@@ -1,0 +1,226 @@
+.list-product {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px;
+  width: 100%;
+  box-sizing: border-box;
+  background-color: #f8fafc;
+  min-height: calc(100vh - 80px);
+  overflow-y: auto;
+}
+
+.listproduct-container {
+  width: 100%;
+  max-width: 1000px;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03), 0 1px 3px rgba(0, 0, 0, 0.02);
+  box-sizing: border-box;
+  border: 1px solid #f1f5f9;
+}
+
+.listproduct-container h2 {
+  font-size: 24px;
+  color: #0f172a;
+  margin-bottom: 28px;
+  margin-top: 0;
+  font-weight: 600;
+}
+
+.listproduct-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #f1f5f9;
+  border-radius: 12px;
+}
+
+/* Custom Scrollbar for the table wrapper */
+.listproduct-table-wrapper::-webkit-scrollbar {
+  height: 6px;
+}
+.listproduct-table-wrapper::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+.listproduct-table-wrapper::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+.listproduct-table-wrapper::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+.listproduct-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  min-width: 700px;
+}
+
+.listproduct-table th {
+  background-color: #f8fafc;
+  color: #475569;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 16px 20px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.listproduct-table td {
+  padding: 16px 20px;
+  border-bottom: 1px solid #f1f5f9;
+  color: #334155;
+  font-size: 15px;
+  vertical-align: middle;
+}
+
+.listproduct-row {
+  transition: background-color 0.2s ease;
+}
+
+.listproduct-row:hover {
+  background-color: #fafafa;
+}
+
+.listproduct-product-img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #f1f5f9;
+}
+
+.product-title-cell {
+  max-width: 250px;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.old-price-cell {
+  color: #94a3b8;
+  text-decoration: line-through;
+}
+
+.new-price-cell {
+  font-weight: 600;
+  color: #000000;
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.badge.women {
+  background-color: #fdf2f8;
+  color: #db2777;
+}
+
+.badge.men {
+  background-color: #eff6ff;
+  color: #2563eb;
+}
+
+.badge.kid {
+  background-color: #f0fdf4;
+  color: #16a34a;
+}
+
+.listproduct-remove-icon {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  display: inline-block;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+  opacity: 0.7;
+}
+
+.listproduct-remove-icon:hover {
+  transform: scale(1.15) rotate(90deg);
+  opacity: 1;
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* Loading Spinner styles */
+.listproduct-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 0;
+  color: #64748b;
+  font-size: 15px;
+}
+
+.spinner {
+  width: 32px;
+  height: 32px;
+  border: 3px solid #e2e8f0;
+  border-top: 3px solid #000000;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  margin-bottom: 12px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Empty State Styles */
+.listproduct-empty {
+  text-align: center;
+  padding: 60px 0;
+  color: #94a3b8;
+  font-size: 15px;
+}
+
+/* Error State Styles */
+.listproduct-error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 40px;
+  background-color: #fff1f2;
+  border: 1px dashed #fca5a5;
+  color: #991b1b;
+  border-radius: 12px;
+  font-weight: 500;
+  text-align: center;
+}
+
+.retry-btn {
+  padding: 8px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  background-color: #991b1b;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.retry-btn:hover {
+  background-color: #7f1d1d;
+}
+
+@media (max-width: 800px) {
+  .list-product {
+    padding: 20px;
+  }
+  .listproduct-container {
+    padding: 24px;
+  }
+}

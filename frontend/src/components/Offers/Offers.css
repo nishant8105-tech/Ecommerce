@@ -1,0 +1,140 @@
+.Offers {
+  width: 100%;
+  max-width: none;
+  height: auto;
+  display: flex;
+  margin: 0;
+  padding: 80px 40px;
+  background: #d2bbcb;
+  border-radius: 0;
+  overflow: hidden;
+  box-shadow: none;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+.Offers-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.Offers-left h1 {
+  color: #4a4a4a;
+  font-size: 56px;
+  font-weight: 700;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.Offers-left p {
+  color: #666666;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.Offers-left button {
+  width: auto;
+  padding: 0 40px;
+  height: 60px;
+  border-radius: 50px;
+  background: black;
+  border: none;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: all 0.3s ease;
+  text-transform: capitalize;
+  letter-spacing: 0.5px;
+}
+
+.Offers-left button:hover {
+  background: #333333;
+  transform: translateY(-2px);
+}
+
+.Offers-left button:active {
+  transform: translateY(0);
+}
+
+.Offers-right {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 50px;
+}
+
+.Offers-right img {
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+@media (max-width: 768px) {
+  .Offers {
+    width: 100%;
+    height: auto;
+    flex-direction: column;
+    padding: 60px 30px;
+    margin: 0;
+    gap: 30px;
+  }
+
+  .Offers-left {
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  .Offers-left h1 {
+    font-size: 40px;
+  }
+
+  .Offers-left p {
+    font-size: 12px;
+  }
+
+  .Offers-left button {
+    padding: 0 30px;
+    height: 55px;
+    font-size: 13px;
+  }
+
+  .Offers-right {
+    padding-top: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .Offers {
+    width: 100%;
+    padding: 40px 20px;
+    margin: 0;
+    border-radius: 0;
+  }
+
+  .Offers-left h1 {
+    font-size: 32px;
+  }
+
+  .Offers-left p {
+    font-size: 11px;
+  }
+
+  .Offers-left button {
+    width: 100%;
+    padding: 0;
+    height: 50px;
+    font-size: 12px;
+    letter-spacing: 0;
+  }
+}
